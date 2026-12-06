@@ -1,129 +1,410 @@
-Index.html
+
 <!DOCTYPE html>
 <html lang="ur" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MaxiPure Water Technologies - Best Water Filters & RO Plants</title>
-  <meta name="description" content="MaxiPure offers premium water filtration systems, domestic and commercial RO plants imported from Taiwan and Vietnam. Serving Lahore locally and exporting globally.">
-  <meta name="keywords" content="MaxiPure, water filter Lahore, RO plant Pakistan, best water purifier, industrial RO system, Taiwan water filter, import export water treatment, اچھرہ, ਲਹੌਰ, DHA, Kent Pure alternative">
-  <meta property="og:title" content="MaxiPure Water Technologies - Global & Local Water Solutions">
-  <meta property="og:description" content="High-quality water purification systems imported from Taiwan and Vietnam. Trusted in Lahore and available worldwide.">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
-    body { background-color: #f4f9fc; color: #333; line-height: 1.6; }
-    header { background: #0056b3; color: white; padding: 2rem 1rem; text-align: center; }
-    .logo { font-size: 2.5rem; font-weight: bold; margin-bottom: 0.5rem; }
-    .tagline { font-size: 1.2rem; opacity: 0.9; }
-    nav { background: #004085; display: flex; justify-content: center; padding: 0.5rem; }
-    nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
-    .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1548839140-29a749e1cf7d?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; color: white; padding: 100px 20px; text-align: center; }
-    .hero h1 { font-size: 3rem; margin-bottom: 20px; }
-    .hero p { font-size: 1.2rem; margin-bottom: 30px; max-width: 800px; margin-left: auto; margin-right: auto; }
-    .btn { background: #25d366; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; font-size: 1.1rem; }
-    .container { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
-    .section-title { text-align: center; margin-bottom: 40px; font-size: 2.5rem; color: #0056b3; }
-    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-    .product-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; padding: 20px; display: flex; flex-direction: column; }
-    .product-card img { max-width: 100%; height: 220px; object-fit: contain; margin-bottom: 15px; }
-    .product-badge { background: #e8f5e9; color: #2e7d32; padding: 6px 12px; border-radius: 4px; font-size: 0.85rem; font-weight: bold; display: inline-block; margin-bottom: 10px; text-transform: uppercase; }
-    .product-card h3 { font-size: 1.3rem; margin-bottom: 10px; height: 3.2em; overflow: hidden; }
-    .rating { color: #f39c12; margin-bottom: 10px; font-weight: bold; }
-    .price { font-size: 1.8rem; font-weight: bold; color: #0056b3; margin: 15px 0; }
-    .add-to-cart { background: #0056b3; color: white; border: none; padding: 12px 20px; border-radius: 5px; cursor: pointer; width: 100%; font-size: 1rem; font-weight: bold; margin-top: auto; transition: background 0.3s; }
-    .add-to-cart:hover { background: #004085; }
-    .seo-section { background: #fff; padding: 40px 20px; margin-top: 60px; border-top: 4px solid #25d366; }
-    .seo-container { max-width: 1000px; margin: auto; }
-    .location-tag { background: #f8f9fa; border-right: 4px solid #0056b3; padding: 20px; margin-bottom: 30px; border-radius: 0 8px 8px 0; }
-    .location-tag h3 { color: #0056b3; margin-bottom: 10px; }
-    .support-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; text-align: center; }
-    .support-box { padding: 20px; background: #fdfdfd; border: 1px solid #eee; border-radius: 8px; }
-    .support-box h3 { margin-bottom: 10px; color: #333; }
-    footer { background: #222; color: white; text-align: center; padding: 40px 0; margin-top: 60px; }
-    .contact-info { margin-bottom: 20px; font-size: 1.1rem; }
-    .social-links a { color: white; margin: 0 10px; font-size: 1.5rem; text-decoration: none; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maxipure Water Technologies - Best Water Purification System in Pakistan</title>
+    <meta name="description" content="Get genuine Taiwan manufactured Maxipure RO systems, Alkaline filters, and commercial water plants in Pakistan. 100% pure material with WQA and NSF certification.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0077be;
+            --secondary-color: #00a8cc;
+            --accent-color: #ffcc00;
+            --text-color: #333;
+            --light-bg: #f9f9f9;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--light-bg);
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+        }
+
+        .top-bar a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--white);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            margin-left: 10px;
+            color: var(--secondary-color);
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-color);
+            margin: 0 15px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,119,190,0.8), rgba(0,168,204,0.8)), url('22519.jpg') no-repeat center center/cover;
+            color: var(--white);
+            padding: 100px 5%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            background-color: var(--accent-color);
+            color: #333;
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background-color: #e6b800;
+        }
+
+        /* Video Section */
+        .video-section {
+            padding: 50px 5%;
+            text-align: center;
+            background-color: var(--white);
+        }
+
+        .video-container {
+            max-width: 800px;
+            margin: 20px auto;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Features/Certification */
+        .features {
+            padding: 50px 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .feature-card i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        /* Catalog */
+        .catalog {
+            padding: 50px 5%;
+        }
+
+        .catalog h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .rating {
+            color: var(--accent-color);
+            margin-bottom: 10px;
+        }
+
+        .buy-btn {
+            background-color: var(--primary-color);
+            color: var(--white);
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.3s;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .buy-btn:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: var(--white);
+            padding: 40px 5%;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .social-links {
+            margin: 20px 0;
+        }
+
+        .social-links a {
+            color: var(--white);
+            font-size: 1.5rem;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Floating Buttons */
+        .floating-buttons {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            z-index: 1001;
+        }
+
+        .float-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            color: var(--white);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+        .float-btn.whatsapp { background-color: #25d366; }
+        .float-btn.facebook { background-color: #3b5998; }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav { flex-direction: column; gap: 15px; }
+        }
+    </style>
 </head>
 <body>
-<header>
-  <div class="logo">MaxiPure</div>
-  <div class="tagline">Global Standards, Local Trust - International Water Solutions</div>
-</header>
-<nav>
-  <a href="#products">ہماری مصنوعات</a>
-  <a href="#coverage">لوکل کوریج</a>
-  <a href="#support">کسٹمر سپورٹ</a>
-</nav>
-<section class="hero">
-  <h1>تائیوان اور ویتنام سے امپورٹ شدہ عالمی معیار کے واٹر فلٹرز</h1>
-  <p>گھریلو اور کمرشل ضروریات کے لیے بہترین واٹر ٹریٹمنٹ سسٹمز، جو پاکستان بھر میں دستیاب ہیں اور عالمی معیار کے مطابق تیار کردہ ہیں۔</p>
-  <a href="https://wa.me/923000852908" class="btn">WhatsApp پر رابطہ کریں</a>
-</section>
-<div class="container" id="products">
-  <h2 class="section-title">نمایاں پراڈکٹس (Featured Products)</h2>
-  <div class="product-grid">
-    
-    <div class="product-card">
-      <span class="product-badge">Alkaline Remineralization</span>
-      <img src="https://images.unsplash.com/photo-1583084764960-ed73bae32d3d?auto=format&fit=crop&w=500&q=80" alt="Model 6 - 600GPD Tankless RO System">
-      <h3>Model 6 - 600GPD Tankless RO System</h3>
-      <div class="rating">★★★★★ 4.9 <span style="color:#666; font-size:0.9rem;">(5153 Reviews)</span></div>
-      <div class="price">$394.99</div>
-      <button class="add-to-cart">آرڈر کرنے کے لیے رابطہ کریں</button>
-    </div>
-    <div class="product-card">
-      <span class="product-badge">Modern Chrome Faucet</span>
-      <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=500&q=80" alt="RO System - Modern Chrome Faucet">
-      <h3>RO System - Modern Chrome Faucet</h3>
-      <div class="rating">★★★★★ 4.9 <span style="color:#666; font-size:0.9rem;">(1696 Reviews)</span></div>
-      <div class="price">$206.99</div>
-      <button class="add-to-cart">آرڈر کرنے کے لیے رابطہ کریں</button>
-    </div>
-    <div class="product-card">
-      <span class="product-badge">Ultraviolet Sterilization</span>
-      <img src="https://images.unsplash.com/photo-1596763390666-41f021c324c4?auto=format&fit=crop&w=500&q=80" alt="Alkaline & UV Water Filter System">
-      <h3>Alkaline & UV Water Filter System</h3>
-      <div class="rating">★★★★★ 4.9 <span style="color:#666; font-size:0.9rem;">(1456 Reviews)</span></div>
-      <div class="price">$298.99</div>
-      <button class="add-to-cart">آرڈر کرنے کے لیے رابطہ کریں</button>
-    </div>
-  </div>
-</div>
-<div class="seo-section" id="coverage">
-  <div class="seo-container">
-    <h2 class="section-title">ہماری لوکل اور انٹرنیشنل سروسز</h2>
-    <div class="location-tag">
-      <h3>لاہور میں خصوصی کوریج (Local Coverage Lahore)</h3>
-      <p>ہم عابد مارکیٹ، اچھرہ، ڈی ایچ اے (DHA), لبرٹی مارکیٹ، برکت مارکیٹ، اور ملتان روڈ کے تمام ریڈیس میں فوری تنصیب اور مینٹیننس کی سہولت فراہم کرتے ہیں۔</p>
-    </div>
-    
-    <div class="support-grid" id="support">
-      <div class="support-box">
-        <h3>ایکسپورٹ کوالٹی</h3>
-        <p>تائیوان اور ویتنام سے امپورٹ شدہ پائیدار اور تصدیق شدہ فلٹر مٹیریل。</p>
-      </div>
-      <div class="support-box">
-        <h3>ماہرانہ تنصیب</h3>
-        <p>تجربہ کار ٹیکنیشنز کی جانب سے محفوظ اور فوری تنصیب کی ضمانت。</p>
-      </div>
-      <div class="support-box">
-        <h3>24/7 کسٹمر سپورٹ</h3>
-        <p>کسی بھی مسئلے کی صورت میں ہماری ٹیم ہمہ وقت آپ کی خدمت میں حاضر ہے۔</p>
-      </div>
-    </div>
-  </div>
-</div>
-<footer>
-  <div class="contact-info">
-    <p>آفس ایڈریس: 79، کامران اپارٹمنٹ، فیروزپور روڈ، اچھرہ، لاہور</p>
-    <p>فون: +92 300 0852908</p>
-  </div>
-  <div class="social-links">
-    <a href="#">W</a>
-    <a href="#">F</a>
-    <a href="#">I</a>
-  </div>
-  <p style="margin-top: 20px;">&copy; 2026 MaxiPure Water Technologies. All Rights Reserved.</p>
-</footer>
+
+    <div class="top-bar">
+        <div><i class="fa fa-phone"></i> رابطہ: 0300-0852908</div>
+        <div>پاکستان میں پانی کی بہترین فلٹریشن</div>
+    </div>
+
+    <nav>
+        <div class="logo"><i class="fa fa-droplet"></i> Maxipure Water</div>
+        <div class="nav-links">
+            <a href="#home">ہوم</a>
+            <a href="#products">پروڈکٹس</a>
+            <a href="#video">انسٹالیشن</a>
+            <a href="#contact">رابطہ</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>خالص پانی، صحت مند زندگی</h1>
+        <p>Maxipure Water Technologies کے ساتھ حاصل کریں 100% خالص اور جراثیم سے پاک پانی۔ تائیوان کی جدید ٹیکنالوجی جو آپ کی صحت کی ضامن ہے۔</p>
+        <a href="#products" class="cta-button">ابھی خریدیں</a>
+    </section>
+
+    <section class="video-section" id="video">
+        <h2>ہماری کچن انسٹالیشن کی جھلک</h2>
+        <div class="video-container">
+            <video controls>
+                <source src="425041.mp4" type="video/mp4">
+                آپ کا براؤزر ویڈیو کو سپورٹ نہیں کرتا۔
+            </video>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <i class="fa fa-certificate"></i>
+            <h3>WQA / NSF سرٹیفائیڈ</h3>
+            <p>معیار اور عالمی معیار کی جانچ شدہ مصنوعات۔</p>
+        </div>
+        <div class="feature-card">
+            <i class="fa fa-shield-heart"></i>
+            <h3>100% پیور مٹیریل</h3>
+            <p>BPA فری اور لیڈ فری اجزاء جو پانی کو محفوظ بنائیں۔</p>
+        </div>
+        <div class="feature-card">
+            <i class="fa fa-truck"></i>
+            <h3>فوری ڈلیوری</h3>
+            <p>پورے پاکستان میں ہوم ڈلیوری اور تنصیب کی سہولت۔</p>
+        </div>
+    </section>
+
+    <section class="catalog" id="products">
+        <h2>ہماری پراڈکٹ کیٹلاگ</h2>
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="21715.jpg" alt="Alkaline + Nanosilver RO">
+                <div class="product-info">
+                    <h3>Alkaline + Nanosilver RO System</h3>
+                    <p>الکلائن فلٹر کے ساتھ بہترین بیکٹیریا کش سسٹم۔</p>
+                    <div class="rating">★★★��★</div>
+                    <div class="product-price">روپے 35,000</div>
+                    <a href="https://wa.me/923000852908?text=I%20want%20to%20order%20Alkaline%20+%20Nanosilver%20RO%20System" class="buy-btn" target="_blank">واٹس ایپ پر آرڈر کریں</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="37.jpg" alt="200 GPD RO System">
+                <div class="product-info">
+                    <h3>200 GPD RO System</h3>
+                    <p>زیادہ پانی کی ضرورت کے لیے ہائی کپیسیٹی سسٹم۔</p>
+                    <div class="rating">★★★★★</div>
+                    <div class="product-price">روپے 45,000</div>
+                    <a href="https://wa.me/923000852908?text=I%20want%20to%20order%20200%20GPD%20RO%20System" class="buy-btn" target="_blank">واٹس ایپ پر آرڈر کریں</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="1059.jpg" alt="Industrial FRP Plant">
+                <div class="product-info">
+                    <h3>Industrial FRP Plant</h3>
+                    <p>کمرشل اور انڈسٹریل استعمال کے لیے مکمل پلانٹ۔</p>
+                    <div class="rating">★★★★★</div>
+                    <div class="product-price">قیمت برائے رابطہ</div>
+                    <a href="https://wa.me/923000852908?text=I%20want%20to%20know%20more%20about%20Industrial%20FRP%20Plant" class="buy-btn" target="_blank">رابطہ کریں</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h3>Maxipure Water Technologies</h3>
+        <p>آپ کے اعتماد کا شکریہ۔ برائے رابطہ نیچے دیے گئے نمبر پر کال یا میسج کریں۔</p>
+        <p>فون / واٹس ایپ: 0300-0852908</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/share/1DhxZNC399/03000852908" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://wa.me/923000852908" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <div class="floating-buttons">
+        <a href="https://wa.me/923000852908" class="float-btn whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.facebook.com/share/1DhxZNC399/03000852908" class="float-btn facebook" target="_blank"><i class="fab fa-facebook"></i></a>
+    </div>
+
 </body>
 </html>
